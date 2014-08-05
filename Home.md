@@ -2,7 +2,7 @@
 
 APASVO is a graphical tool to perform onset detection and picking in seismic traces in an easy and user friendly way. To do that, APASVO implements three different automatic picking algorithms: STA-LTA [\[1\]](#ref1), AMPA [\[2\]](#ref2) and Takanami's AR-AIC algorithm [\[3\]](#ref3). Using APASVO you can read a seismic trace stored in a text or binary file, configure and apply one of the picking algorithms included, view and/or edit manually the results if necessary, and finally save either the list of detected onsets to CSV format or the estimated characteristic function to text or binary format.
 
-APASVO is a multiplatform tool that works on Windows, Linux and OS X. Prebuilt packages of APASVO are available for Windows and Linux, you can download them [here](https://github.com/jemromerol/apasvo/releases). It is licensed under GNU [GPLv3](http://www.gnu.org/licenses/gpl-3.0.html) license, giving users the freedom to use, distribute and even modify the code (as long as the modified version is also distributed as free software under the GPL license). APASVO is currently at an early stage of development, meaning it is open to additions and changes.
+APASVO is a multiplatform tool that works on Windows, Linux and OS X. Prebuilt packages of APASVO are available for Windows and Linux, you can download them [here](https://github.com/jemromerol/apasvo/releases). It is licensed under GNU [GPLv3](http://www.gnu.org/licenses/gpl-3.0.html) license, giving users the freedom to use, distribute and even modify the code (as long as the modified version is also distributed as free software under the GPL license). APASVO is currently at an early stage of development, meaning it is open to new features and changes.
 
 ### Main features:
 
