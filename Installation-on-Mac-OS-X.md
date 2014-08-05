@@ -1,0 +1,1 @@
+Sorry, but no precompiled version for OS X is available yet. You can try to install it from Python repositories or from source by following a similar procedure to that described for [Linux](https://github.com/jemromerol/apasvo/wiki/Installation-on-Linux).
