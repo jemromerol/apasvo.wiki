@@ -21,13 +21,12 @@ APASVO is a multiplatform tool that works on Windows, Linux and OS X. Prebuilt p
 
 ### Screenshots
 
-* [http://jemromerol.github.io/media/apasvo-screenshot-1.jpg](http://jemromerol.github.io/media/apasvo-screenshot-1.jpg)
-* [http://jemromerol.github.io/media/apasvo-screenshot-2.jpg](http://jemromerol.github.io/media/apasvo-screenshot-2.jpg)
-* [http://jemromerol.github.io/media/apasvo-screenshot-3.jpg](http://jemromerol.github.io/media/apasvo-screenshot-3.jpg)
-* [http://jemromerol.github.io/media/apasvo-screenshot-4.jpg](http://jemromerol.github.io/media/apasvo-screenshot-4.jpg)
-* [http://jemromerol.github.io/media/apasvo-screenshot-5.jpg](http://jemromerol.github.io/media/apasvo-screenshot-5.jpg)
-* [http://jemromerol.github.io/media/apasvo-screenshot-6.jpg](http://jemromerol.github.io/media/apasvo-screenshot-6.jpg)
-
+[[[http://jemromerol.github.io/media/apasvo-screenshot-1.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-1.jpg)
+[[[http://jemromerol.github.io/media/apasvo-screenshot-2.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-2.jpg)
+[[[http://jemromerol.github.io/media/apasvo-screenshot-3.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-3.jpg)
+[[[http://jemromerol.github.io/media/apasvo-screenshot-4.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-4.jpg)
+[[[http://jemromerol.github.io/media/apasvo-screenshot-5.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-5.jpg)
+[[[http://jemromerol.github.io/media/apasvo-screenshot-6.jpg|float|frame|align=left|height=200px]]](http://jemromerol.github.io/media/apasvo-screenshot-6.jpg)
 ###  References
 
 <a name="ref1">[1]</a>	Trnkoczy, A. (2002). Understanding and parameter setting of STA/LTA trigger algorithm. IASPEI New Manual of Seismological Observatory Practice, 2, 1-19.
