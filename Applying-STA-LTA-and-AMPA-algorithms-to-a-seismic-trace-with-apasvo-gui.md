@@ -2,7 +2,7 @@ You can use STA-LTA and AMPA algorithms by clicking on the **Apply STA-LTA** ([[
 
 [[http://jemromerol.github.io/media/analysis-toolbar.png|align=center|alt=analysis toolbar]]
 
-If you can not see the analysis bar, make sure to have it activated from **View > Toolbars > Analysis Toolbar**. 
+If you can't see the analysis bar, make sure to have it activated from **View > Toolbars > Analysis Toolbar**. 
 
 You can also apply the algorithms by using **Analysis > STA-LTA...** and **Analysis > AMPA...**
 
