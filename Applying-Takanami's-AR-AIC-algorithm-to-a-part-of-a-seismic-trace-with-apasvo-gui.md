@@ -1,4 +1,4 @@
-To use the Takanami's autoregressive method in a portion of the seismic trace seismogram select the desired portion by clicking and dragging on the main view of the signal. After selecting the portion, you can use the **Apply Takanami** ([[http://jemromerol.github.io/media/takanami-icon.png|align=center|alt=takanami icon]]) tool from the analysis toolbar: 
+To use the Takanami's autoregressive method in a portion of the seismic trace select the desired portion by clicking and dragging on the main view of the signal. After selecting the portion, you can use the **Apply Takanami** ([[http://jemromerol.github.io/media/takanami-icon.png|align=center|alt=takanami icon]]) tool from the analysis toolbar: 
 
 [[http://jemromerol.github.io/media/analysis-toolbar.png|align=center|alt=analysis toolbar]]
 
