@@ -35,6 +35,8 @@ The shaded section of the minimap represents the portion of the signal visible i
 
 You can also interact with the main view to explore the signal by using the tools in the navigation toolbar: 
 
+[[http://jemromerol.github.io/media/nav-toolbar.png|align=center|alt=nav toolbar]]
+
 * To drag or zoom the signal click on the **Pan/Zoom** tool  ([[http://jemromerol.github.io/media/move.png|alt=panning tool]]). Once selected, the mouse cursor will become a hand when moved over the main view of the signal. Clicking and dragging with the left mouse button you can move the signal in the desired direction. Clicking and dragging with the right button increases or decreases the zoom in the desired direction. 
 
 * To zoom in/out on a specific part of the seismogram use the **Zoom to Rectangle** tool ([[http://jemromerol.github.io/media/zoom_to_rect.png|alt=zoom to rect]]). Once selected, the mouse cursor will become a cross when moved over the main view of the signal. When clicking and dragging with the left mouse button a rectangle is drawn indicating the area to be zoomed-in after the mouse button is released. Using the same method with the right mouse button zooms out in the selected area. 
