@@ -17,7 +17,7 @@ Prebuilt packages of APASVO for Linux are available for both 32-bit and 64-bit a
 
 >**Warning**
 >
->Installing from PyPI is a long and delicate process that involves installing several large libraries and >their dependencies, so it is discouraged unless you are confident about installing python applications with >multiple dependencies from source. In any case, **PREBUILT PACKAGES ARE THE RECOMMENDED WAY OF INSTALLING APASVO**.
+>Installing from PyPI is a long and delicate process that involves installing several large libraries and their dependencies, so it is discouraged unless you are confident about installing python applications with multiple dependencies from source. In any case, **PREBUILT PACKAGES ARE THE RECOMMENDED WAY OF INSTALLING APASVO**.
 
 ####<a name="prerequisites"></a>Prerequisites
 Make sure you have Python 2.7.x installed. Then, install the latest [pip](http://pip.readthedocs.org/en/latest/installing.html) distribution.
