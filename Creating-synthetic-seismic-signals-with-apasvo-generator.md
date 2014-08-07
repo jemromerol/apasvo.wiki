@@ -63,7 +63,7 @@ Rendered signals has the following characteristics:
 * Noise power: 0.0 dB.
 * FIR filter coefficients: _coeffs.txt_.
 * Length: 1200 seconds.
-* Arrival time: 250.0 seconds.
+* Onset time: 250.0 seconds.
 
 So, the following is the content of _settings.txt_:
 
