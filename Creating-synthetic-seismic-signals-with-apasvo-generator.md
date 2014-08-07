@@ -1,4 +1,4 @@
-The **apasvo-generator** tool allows you to generate sets of artificial seismic signals in order to be used for test cases. It also allows to add background seismic noise to existing signals. 
+The **apasvo-generator** tool allows you to generate sets of artificial seismic signals for test cases. It also allows to add background seismic noise to existing signals. 
 
 Artificial earthquakes are generated at desired start point from white noise band-filtered and modulated by using different envelope functions for each band. 
 
