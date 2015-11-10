@@ -28,13 +28,13 @@ APASVO depends on a list of Python packages, which you can check in the project'
 However, some of these packages require installation of a number of additional dependencies. If you're on a Debian / Ubuntu system, you can install these dependencies using the command:
 
 ```bash
-$ sudo apt-get build-dep python-pyside python-matplotlib python-numpy python-scipy
+$ sudo apt-get build-dep python-pyside python-matplotlib python-numpy python-scipy libxml2-dev libxslt-dev python-dev
 ```
 
 Or if you are in Fedora/RedHat, first install `yum-builddep` and then use the command:
 
 ```bash
-$ su -c "yum-builddep python-pyside python-matplotlib"
+$ su -c "yum-builddep python-pyside python-matplotlib libxml2-dev libxslt-dev python-dev"
 ```
 
 ####Install
